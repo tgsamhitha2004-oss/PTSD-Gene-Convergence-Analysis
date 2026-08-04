@@ -23,7 +23,7 @@ This project investigates candidate genes involved in PTSD by integrating eviden
 - NetworkX
 
 ## Author
-Gnana Samhitha Turaka
-Archi Patel
-Nikhil Vijay
-Rihana Sultan
+Gnana Samhitha Turaka | 
+Archi Patel | 
+Nikhil Vijay | 
+Rihana Sultan | 
